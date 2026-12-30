@@ -45,7 +45,8 @@
 <p>Kamerayı yalnızca siz açtığınızda kullanırız (örneğin "Bu ne?" diye sorduğunuzda). Kamera açıkken görüntü kareleri, anlatılması için Google Gemini API'ye gönderilir. Görüntüler telefonda saklanmaz.</p>
 
 <h2>4. Konum</h2>
-<p>Konumunuz hava durumu, ezan vakitleri, yakındaki yerler, yol tarifi, varış süresi, rota havası, park yeri ve sürüş özellikleri için kullanılır. Bu amaçla konum koordinatları aşağıdaki servislere gönderilir. Konum geçmişinizi saklamayız; yalnızca kaydetmenizi istediğiniz yerler (ev, iş, park yeri) telefonunuzda tutulur.</p>
+<p>Konumunuz hava durumu, ezan vakitleri, yakındaki yerler, yol tarifi, varış süresi, rota havası, park yeri ve sürüş özellikleri için kullanılır. Bu amaçla konum koordinatları aşağıdaki servislere gönderilir. Konum geçmişinizi saklamayız; yalnızca kayıtlı yerler (ev, iş) ve son park yeriniz telefonunuzda tutulur.</p>
+<p><strong>Sürüşü kendiliğinden algılama (isteğe bağlı):</strong> Bu ayarı açar ve konum iznini "Her Zaman" olarak verirseniz, Jarviis açık değilken de iPhone siz önemli bir mesafe yer değiştirdiğinizde Jarviis'i kısa süreliğine uyandırır. Jarviis hızınıza bakar; araçla gidiyorsanız radar ve mola uyarılarını başlatır, yolculuk bitince aracın durduğu yeri park yeri olarak kaydeder. Araçla gitmiyorsanız konum takibini hemen kapatır. Bu sırada da konum geçmişi tutulmaz. Sürüş sırasında radar bilgisi için yaklaşık konumunuz OpenStreetMap'e sorulur. Ayarı Jarviis menüsünden kapatabilir ya da konum iznini iPhone Ayarlar'ından değiştirebilirsiniz.</p>
 
 <h2>5. Rehber, takvim, anımsatıcılar ve müzik</h2>
 <p>Bu izinler yalnızca siz istediğinizde kullanılır: "Annemi ara" dediğinizde rehberde kişi aranır, takvim etkinlikleri okunur veya eklenir, hatırlatıcı oluşturulur, müzik çalınır. Bu bilgiler toplu olarak bir yere yüklenmez; yalnızca isteğinizle ilgili kısım (örneğin bir etkinliğin adı) cevap üretilmesi için konuşmaya eklenebilir. Arama ve mesajlar iPhone'un kendi ekranından, sizin onayınızla yapılır.</p>
@@ -57,7 +58,7 @@
   <tr><td>Apple Haritalar (MapKit)</td><td>Yol tarifi, varış süresi, adres arama</td><td>Konum ve varış noktası</td></tr>
   <tr><td>Open-Meteo</td><td>Hava durumu ve rota havası</td><td>Konum koordinatları</td></tr>
   <tr><td>Aladhan</td><td>Ezan vakitleri</td><td>Konum koordinatları veya şehir</td></tr>
-  <tr><td>OpenStreetMap (Overpass)</td><td>Yakındaki yerler</td><td>Konum koordinatları</td></tr>
+  <tr><td>OpenStreetMap (Overpass)</td><td>Sürüşte sabit radar yerleri ve hız sınırları</td><td>Konum koordinatları</td></tr>
   <tr><td>Google News RSS, Vikipedi, Frankfurter, TheSportsDB</td><td>Haberler, genel bilgi, döviz, spor</td><td>Yalnızca aranan konu; kişisel bilgi gönderilmez</td></tr>
   <tr><td>Apple App Store</td><td>Abonelik ödemeleri</td><td>Ödemeyi Apple yürütür; kart bilgilerinizi biz görmeyiz</td></tr>
 </table>

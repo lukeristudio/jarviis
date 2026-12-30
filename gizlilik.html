@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jarviis · Gizlilik Politikası</title>
+<style>
+  :root { color-scheme: light dark; --ink:#0b1220; --cyan:#1aa7d6; }
+  body { font: 17px/1.65 -apple-system, system-ui, "Segoe UI", sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; color: #1d2433; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e6ebf2; background: var(--ink); } a { color: #6fd3f5; } }
+  h1 { font-size: 30px; margin-bottom: 4px; }
+  h2 { font-size: 21px; margin-top: 36px; }
+  .tarih { opacity: .65; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #8884; }
+  a { color: var(--cyan); }
+  nav { margin-bottom: 24px; font-size: 15px; }
+</style>
+</head>
+<body>
+<nav><a href="index.html">Jarviis</a> · <a href="destek.html">Destek</a></nav>
+<h1>Gizlilik Politikası</h1>
+<p class="tarih">Son güncelleme: 30 Aralık 2026</p>
+
+<p>Bu politika, iPhone ve CarPlay için geliştirilen <strong>Jarviis: Türkçe Sesli Asistan</strong> uygulamasının ("Jarviis") hangi bilgileri nasıl kullandığını açıklar. Jarviis'i Yiğit Can Şen geliştirmektedir.</p>
+
+<h2>Kısaca</h2>
+<ul>
+  <li>Jarviis'te hesap açmanız gerekmez; adınızı, e-postanızı veya telefon numaranızı istemeyiz.</li>
+  <li>Reklam göstermeyiz, sizi uygulamalar ve siteler arasında izlemeyiz, verinizi satmayız.</li>
+  <li>Bizim (geliştiricinin) bir sunucumuz yoktur; konuşmalarınızı biz saklamayız.</li>
+  <li>Konuştuğunuzda sesiniz, cevap üretilmesi için Google'ın Gemini yapay zekâ servisine gönderilir.</li>
+  <li>Hafıza, kayıtlı yerler ve geçmiş gibi bilgiler yalnızca telefonunuzda tutulur.</li>
+</ul>
+
+<h2>1. Konuşmalar (ses ve yazı)</h2>
+<p>Jarviis ile bir konuşma başlattığınızda mikrofondan gelen ses, cevap üretilmesi için şifreli bağlantıyla <strong>Google Gemini API</strong>'ye iletilir. Jarviis'in cevabı da bu servisten gelir. Konuşmanın ekrandaki yazı dökümü telefonunuzdaki geçmişte saklanır ve uygulamadan silinebilir.</p>
+<p>Bir isteği yerine getirmek için gerektiğinde konuşmaya şu bilgiler de eklenebilir: Jarviis'e kaydetmesini söylediğiniz bilgiler (adınız, tercihleriniz gibi), istediğiniz bir takvim etkinliğinin veya kişinin adı, hava durumu ve yol tarifi gibi araç sonuçları.</p>
+<p>Google'ın bu verileri nasıl işlediği Google'ın kendi koşullarına tabidir: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> ve <a href="https://ai.google.dev/gemini-api/terms">Gemini API Ek Hizmet Şartları</a>.</p>
+
+<h2>2. "Jarvis" uyandırma kelimesi</h2>
+<p>Arabada uyandırma özelliği açıksa ve Jarviis CarPlay ekranında beklerken, telefon "Jarvis" kelimesini dinler. Bu dinleme Apple'ın cihaz içi konuşma tanımasıyla <strong>telefonunuzun içinde</strong> yapılır; bu sırada ses hiçbir yere gönderilmez ve kaydedilmez. Kelime duyulunca normal konuşma başlar (bkz. madde 1). Özelliği uygulama menüsünden kapatabilirsiniz.</p>
+
+<h2>3. Kamera</h2>
+<p>Kamerayı yalnızca siz açtığınızda kullanırız (örneğin "Bu ne?" diye sorduğunuzda). Kamera açıkken görüntü kareleri, anlatılması için Google Gemini API'ye gönderilir. Görüntüler telefonda saklanmaz.</p>
+
+<h2>4. Konum</h2>
+<p>Konumunuz hava durumu, ezan vakitleri, yakındaki yerler, yol tarifi, varış süresi, rota havası, park yeri ve sürüş özellikleri için kullanılır. Bu amaçla konum koordinatları aşağıdaki servislere gönderilir. Konum geçmişinizi saklamayız; yalnızca kaydetmenizi istediğiniz yerler (ev, iş, park yeri) telefonunuzda tutulur.</p>
+
+<h2>5. Rehber, takvim, anımsatıcılar ve müzik</h2>
+<p>Bu izinler yalnızca siz istediğinizde kullanılır: "Annemi ara" dediğinizde rehberde kişi aranır, takvim etkinlikleri okunur veya eklenir, hatırlatıcı oluşturulur, müzik çalınır. Bu bilgiler toplu olarak bir yere yüklenmez; yalnızca isteğinizle ilgili kısım (örneğin bir etkinliğin adı) cevap üretilmesi için konuşmaya eklenebilir. Arama ve mesajlar iPhone'un kendi ekranından, sizin onayınızla yapılır.</p>
+
+<h2>6. Kullanılan diğer servisler</h2>
+<table>
+  <tr><th>Servis</th><th>Ne için</th><th>Gönderilen bilgi</th></tr>
+  <tr><td>Google Gemini API</td><td>Konuşma ve cevaplar</td><td>Ses, yazı, kamera görüntüsü (açıksa), isteğe ait bilgiler</td></tr>
+  <tr><td>Apple Haritalar (MapKit)</td><td>Yol tarifi, varış süresi, adres arama</td><td>Konum ve varış noktası</td></tr>
+  <tr><td>Open-Meteo</td><td>Hava durumu ve rota havası</td><td>Konum koordinatları</td></tr>
+  <tr><td>Aladhan</td><td>Ezan vakitleri</td><td>Konum koordinatları veya şehir</td></tr>
+  <tr><td>OpenStreetMap (Overpass)</td><td>Yakındaki yerler</td><td>Konum koordinatları</td></tr>
+  <tr><td>Google News RSS, Vikipedi, Frankfurter, TheSportsDB</td><td>Haberler, genel bilgi, döviz, spor</td><td>Yalnızca aranan konu; kişisel bilgi gönderilmez</td></tr>
+  <tr><td>Apple App Store</td><td>Abonelik ödemeleri</td><td>Ödemeyi Apple yürütür; kart bilgilerinizi biz görmeyiz</td></tr>
+</table>
+
+<h2>7. Telefonunuzda saklananlar</h2>
+<p>Hafızaya kaydettirdiğiniz bilgiler, kayıtlı yerler, park yeri, konuşma geçmişi, günlük kullanım süresi ve ayarlar yalnızca telefonunuzda tutulur. Jarviis'e "unut" veya "her şeyi unut" diyerek hafızayı silebilir, uygulamayı silerek tüm bu verileri kaldırabilirsiniz.</p>
+
+<h2>8. Çocuklar</h2>
+<p>Jarviis 13 yaşından küçük çocuklara yönelik değildir ve bilerek çocuklardan veri toplamayız.</p>
+
+<h2>9. Haklarınız</h2>
+<p>Bizde size ait bir kayıt bulunmadığı için verileriniz telefonunuzda sizin kontrolünüzdedir. 6698 sayılı KVKK ve diğer mevzuat kapsamındaki sorularınız için aşağıdaki adresten bize ulaşabilirsiniz. Google'a iletilen veriler için Google'ın sunduğu yollar geçerlidir.</p>
+
+<h2>10. Değişiklikler</h2>
+<p>Bu politikayı güncellersek bu sayfadaki tarihi değiştiririz. Önemli değişiklikleri uygulama içinde de bildiririz.</p>
+
+<h2>İletişim</h2>
+<p>E-posta: <a href="mailto:hello@lukeristudio.com">hello@lukeristudio.com</a></p>
+</body>
+</html>
